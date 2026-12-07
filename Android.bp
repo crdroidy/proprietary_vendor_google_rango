@@ -643,7 +643,8 @@ android_app_import {
     name: "MoseyApp",
     owner: "google",
     apk: "proprietary/system_ext/priv-app/MoseyApp/MoseyApp.apk",
-    certificate: "platform",
+    preprocessed: true,
+    presigned: true,
     dex_preopt: {
         enabled: false,
     },
