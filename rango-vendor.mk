@@ -695,8 +695,10 @@ PRODUCT_COPY_FILES += \
     vendor/google/rango/proprietary/recovery/lib/firmware/usb_phy_fw_2.27.0.bin:$(TARGET_COPY_OUT_RECOVERY)/root/lib/firmware/usb_phy_fw_2.27.0.bin \
     vendor/google/rango/proprietary/recovery/system/etc/init/android.hardware.boot-service.default_recovery-pixel.rc:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/init/android.hardware.boot-service.default_recovery-pixel.rc \
     vendor/google/rango/proprietary/recovery/system/etc/init/android.hardware.health-service.laguna_recovery.rc:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/init/android.hardware.health-service.laguna_recovery.rc \
+    vendor/google/rango/proprietary/system_ext/etc/default-permissions/default-permissions-com.google.android.mosey.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/default-permissions/default-permissions-com.google.android.mosey.xml \
     vendor/google/rango/proprietary/system_ext/etc/default-permissions/default-permissions-euiccpixel.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/default-permissions/default-permissions-euiccpixel.xml \
     vendor/google/rango/proprietary/system_ext/etc/init/init.gs_watchdogd.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/init.gs_watchdogd.rc \
+    vendor/google/rango/proprietary/system_ext/etc/init/mosey.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/mosey.rc \
     vendor/google/rango/proprietary/system_ext/etc/init/sconed.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/sconed.rc \
     vendor/google/rango/proprietary/system_ext/etc/init/vendor.google.edgetpu_app_service@1.0-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.google.edgetpu_app_service@1.0-service.rc \
     vendor/google/rango/proprietary/system_ext/etc/init/vendor.google.whitechapel.audio.hal.parserservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.google.whitechapel.audio.hal.parserservice.rc \
@@ -716,6 +718,7 @@ PRODUCT_COPY_FILES += \
     vendor/google/rango/proprietary/system_ext/etc/permissions/com.shannon.rcsservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.shannon.rcsservice.xml \
     vendor/google/rango/proprietary/system_ext/etc/permissions/google-ril.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/google-ril.xml \
     vendor/google/rango/proprietary/system_ext/etc/permissions/oemrilhook.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/oemrilhook.xml \
+    vendor/google/rango/proprietary/system_ext/etc/permissions/privapp-permissions-com.google.android.mosey.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-com.google.android.mosey.xml \
     vendor/google/rango/proprietary/system_ext/etc/permissions/privapp-permissions-google-se-lineage.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-google-se-lineage.xml \
     vendor/google/rango/proprietary/system_ext/etc/permissions/privapp-permissions-satellite.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-satellite.xml \
     vendor/google/rango/proprietary/system_ext/etc/permissions/privapp-permlist_com.google.android.grilservice.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permlist_com.google.android.grilservice.xml \
@@ -732,6 +735,7 @@ PRODUCT_PACKAGES += \
     com.google.edgetpu_app_service-V10-ndk \
     com.google.edgetpu_vendor_service-V2-ndk \
     libmediaadaptor \
+    libmosey_daemon_ffi \
     libpixeldisplaymanager_jni \
     libpixelimsmedia \
     vendor.google.whitechapel.audio.audioext@4.0 \
@@ -764,6 +768,7 @@ PRODUCT_PACKAGES += \
     EuiccGoogleOverlay \
     EuiccSupportPixel-P23 \
     EuiccSupportPixelPermissions \
+    MoseyApp \
     MyVerizonServices \
     OemRilService \
     PixelDisplayService \
@@ -791,6 +796,7 @@ PRODUCT_PACKAGES += \
     camera_interference_avoidance_framework_compatibility_matrix_system_ext \
     imageprocessing_hal_framework_compatibility_matrix_system_ext \
     com.google.pixel.camera.services@1.0-service-google.xml \
+    manifest_mosey.xml \
     vendor.google.edgetpu_app_service@1.0-service.xml \
     android.hardware.boot-service.default_recovery-pixel.xml \
     android.hardware.health-service.laguna_recovery.xml \
@@ -802,6 +808,7 @@ PRODUCT_PACKAGES += \
     gs_watchdogd \
     vendor.google.edgetpu_app_service@1.0-service \
     vendor.google.whitechapel.audio.hal.parserservice \
+    mosey_server \
     sconed \
     android.hardware.boot-service.default_recovery-pixel \
     android.hardware.health-service.laguna_recovery
